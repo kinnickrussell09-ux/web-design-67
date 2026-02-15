@@ -1,61 +1,70 @@
+body {
+    margin: 0;
+}
+
 header {
-    display: grid;
-    gap: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
 }
 
 nav {
     display: flex;
-    justify-content: right;
-    align-content: flex-start;
-    gap: 55px;
-    padding: 45px;
-    margin-top: -130px;
+    gap: 30px;
 }
 
-nav a {
-    text-decoration: none;
-    font-size: 20px;
-    font-weight: bold;
-}
-
-#CrossT {
-    text-align: center;
-    margin-top: -50px;
-}
-
-#spraycan {
-    font-size: 20px;
-    padding-top: 15px;
-    text-align: center;
-}
-
-.Jesus {
-    text-align: center;
-    font-size: 50px;
+section {
+    padding: 40px 20px;
 }
 
 footer {
     text-align: center;
-    padding: 10px;
-    margin-top: 200px;
+    padding: 20px;
 }
 
-#CrossT {
+.products {
     display: flex;
-    justify-content: center;
-    padding-top: 25px;
-    padding-bottom: 25px;
-    margin-left: 25%;
-    margin-right: 25%;
     flex-direction: column;
     align-items: center;
-    border-radius: 50px;
 }
 
-@media only screen and (max-width: 430px) {
+.product-text {
+    max-width: 600px;
+    margin-bottom: 30px;
 }
 
-#fly {
-    padding-left: 30px;
-    font-size: 35px;
+.price-table {
+    width: 80%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 500px;
+    gap: 15px;
+}
+
+@media only screen and (min-width: 768px) {
+
+    .products {
+        align-items: flex-start;
+        width: 60%;
+        margin: 0 auto;
+    }
+
+    .contact-section {
+        width: 50%;
+        margin: 0 auto;
+    }
+
 }

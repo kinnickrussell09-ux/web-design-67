@@ -1,36 +1,54 @@
-<!<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Suspicious Shop</title>
+    <title>Contact | Suspicious Shop</title>
     <link rel="stylesheet" href="../CSS/general.css">
 </head>
-<body>
-    <header>
-        <a href="../index.html"><h1 class="Homer">Suspicious Shop</h1></a>
-        <nav>   
-            <a href="product.html">Products</a>
-            <a href="contact.html">Contact Me</a>
-        </nav>
-    </header>
-    <h1 class="Jesus">Have Any Questions?</h1>
-    <form id="form">
-        <label>Name</label>
-        <input type="text" required>
 
-        <label>Email</label>
-        <input type="email" required>
+<body>
+
+<header>
+    <h1 class="Homer">
+        <a href="../index.html">Suspicious Shop</a>
+    </h1>
+
+    <nav>   
+        <a href="product.html">Products</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+</header>
+
+<section class="contact-section">
+
+    <h1 class="page-title">Have Any Questions?</h1>
+
+    <form id="form">
+
+        <label for="name">Name</label>
+        <input id="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" required>
 
         <label for="comments">Comment</label>
-        <textarea id="comments" name="comments" required>Write a comment...</textarea>
-        <input id="submit" type="submit">
-        <p id="Phone">Contact - 641-660-8676</p>
-        <p id="Phone">Gmail - kinnickrussell09@gmail.com</p>
+        <textarea id="comments" name="comments" placeholder="Write your comment here..." required></textarea>
+
+        <input id="submit" type="submit" value="Send Message">
 
     </form>
-        <footer>
-        <p id="foot">© 2025 Kinnick Russell</p>
-    </footer>
+
+    <div class="contact-info">
+        <p>Phone: 641-660-8676</p>
+        <p>Email: kinnickrussell09@gmail.com</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2025 Kinnick Russell</p>
+</footer>
+
 </body>
 </html>
