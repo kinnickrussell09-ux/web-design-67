@@ -68,3 +68,65 @@ footer {
     }
 
 }
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.product-card {
+    max-width: 60px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.product-img {
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.banner-img {
+    width: 10%;
+    max-height: 30px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media only screen and (min-width: 768px) {
+
+    .product-card {
+        display: flex;
+        gap: 30px;
+        align-items: center;
+        text-align: left;
+    }
+
+    .product-img {
+        width: 30%;
+    }
+
+    .product-text {
+        width: 50%;
+    }
+
+}
+
+@media only screen and (min-width: 900px) {
+
+    .hero-container {
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 50%;
+    }
+
+    .hero-text {
+        width: 100%;
+        padding-left: 0px;
+    }
+
+}
